@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diseñador Freelancer</title>
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Krub:wght@400;700&display=swap"
+    />
+    <link rel="preload" href="css/styles.css" as="style" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <!-- <style>
+      h1 {
+        text-align: center;
+        text-align: right;
+        color: red;
+      }
+    </style> -->
+  </head>
+
+  <body>
+    <header>
+      <h1 class="title krub-bold scroll" id="title">
+        Lucas Costamagna <span>Freelancer</span>
+      </h1>
+    </header>
+
+    <div class="nav-bg">
+      <nav class="main-navigation container">
+        <!-- <a href="nosotros.html">Inicio</a> (Ejemplo) -->
+        <a href="#">Inicio</a>
+        <a href="#">Sobre Mi</a>
+        <a href="#">Clientes</a>
+        <a href="#">Contacto</a>
+      </nav>
+    </div>
+
+    <!--     <ul>
+        <li></li> Tambien se utilizaban este metodo con ul que es una lista desordenada donde li permite agregar elementos a la lista. (si el menu es de multiples niveles se lo utiliza)
+                  El ul es una lista desordenada y el ol es una lista ordenada, la diferencia es que el ol tiene un numero o letra para cada elemento de la lista y el ul no tiene nada.
+    </ul> -->
+
+    <section class="hero">
+      <div class="contenido_hero">
+        <h2 class="title">Diseño y desarrollo web profesional</h2>
+
+        <div class="ubication">
+          <img src="img/map.svg" alt="Map Icon" class="map_img" />
+
+          <div class="text_ubication">
+            <span>Villa María, Córdoba</span>
+            <a class="button" href="#">Contactar</a>
+          </div>
+        </div>
+
+        <!-- No se recomienta tener escrito todo en mayusculas (CONTACTAR) despues en css se modifica -->
+      </div>
+      <!-- .contenido_hero -->
+    </section>
+
+    <main class="container shadow">
+      <h2 class="scroll">Mis servicios</h2>
+
+      <div class="services">
+        <section class="service">
+          <h3>Diseño web</h3>
+          <div class="icons">
+            <img
+              src="img/DiseñoWeb.png"
+              alt="Diseño Web"
+              class="services_img"
+            />
+          </div>
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipiscing elit hac sapien.
+          </p>
+        </section>
+
+        <section class="service">
+          <h3>Aplicaciones web</h3>
+          <div class="icons">
+            <img
+              src="img/AppWeb.png"
+              alt="Aplicaciones Web"
+              class="services_img"
+            />
+          </div>
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipiscing elit hac sapien.
+          </p>
+        </section>
+
+        <section class="service">
+          <h3>E-Commerce</h3>
+          <div class="icons">
+            <img
+              src="img/E-Commerce.png"
+              alt="E-Commerce"
+              class="services_img"
+            />
+          </div>
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipiscing elit hac sapien.
+          </p>
+        </section>
+      </div>
+
+      <section class="contact">
+        <h2 class="scroll">Contacto</h2>
+
+        <form class="form">
+          <fieldset>
+            <legend>Contáctame llenando el formulario</legend>
+
+            <div class="field_container">
+              <div class="field">
+                <label for="">Nombre</label>
+                <input class="input-text" type="text" placeholder="Tu Nombre" />
+                <!-- para telefono celular existe muchas funcionalidades utiles, como tel, email, etc... -->
+              </div>
+
+              <div class="field">
+                <label for="">Teléfono</label>
+                <input
+                  class="input-text"
+                  type="tel"
+                  placeholder="Tu Teléfono"
+                />
+              </div>
+
+              <div class="field">
+                <label for="">Correo</label>
+                <input class="input-text" type="email" placeholder="Mail" />
+              </div>
+
+              <div class="field">
+                <label for="">Mensaje</label>
+                <textarea
+                  class="input-text"
+                  placeholder="Escriba su mensaje"
+                ></textarea>
+              </div>
+            </div>
+            <!-- contenedor de campos / .field_container -->
+
+            <div class="flex flex_align-right">
+              <input class="button" type="submit" value="Enviar" />
+            </div>
+            <!-- <button>Enviar</button> -->
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Todos los derechos reservados. Lucas Costamagna.</p>
+    </footer>
+  </body>
+</html>
